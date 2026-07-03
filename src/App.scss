@@ -1,0 +1,25 @@
+.inputfield {
+  display: flex;
+  margin-top: 1rem;
+  border-radius: 5px;
+  border: green solid 2px;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.todoList {
+  margin-top: 1rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  &__item {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+    margin: 1rem;
+  }
+}
